@@ -1,4 +1,4 @@
-import styled from "styled-components";
+import styled from 'styled-components';
 
 import BackgroundLogin from '../../assets/background-left.svg'
 import background from '../../assets/background-right.svg'
@@ -25,7 +25,7 @@ export const LeftContainer = styled.div`
     justify-content: center;
 
     img {
-        width: 80%;
+        width: 54%;
     }
 `;
 
@@ -54,12 +54,13 @@ export const RightContainer = styled.div`
 `;
 
 export const Title = styled.h2`
-    font-family: "Space Grotesk", sans-serif;
+    font-family: 'Road Rage', sans-serif;
     font-size: 40px;
     color: #ffff;
 
     span {
         color: #9758A6;
+        font-family: 'Road Rage', sans-serif;
     }
 `;
 
@@ -94,5 +95,5 @@ export const InputContainer = styled.div`
     }
 `;
 
-export const Button = styled.button``;
+
 
