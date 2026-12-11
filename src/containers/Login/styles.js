@@ -93,6 +93,14 @@ export const InputContainer = styled.div`
         font-weight: 600;
         color: #ffff;
     }
+
+    p {
+        font-size: 14px;
+        line-height: 80%;
+        color: #Cf3057;
+        font-weight: 600;
+        height: 10px;
+    }
 `;
 
 
